@@ -1,0 +1,14 @@
+C:\Users\jefferson.crodrigue4\source\repos\Aula 1  fase 2\Aula 1  fase 2\bin\Debug\net8.0\Aula 1  fase 2.exe
+C:\Users\jefferson.crodrigue4\source\repos\Aula 1  fase 2\Aula 1  fase 2\bin\Debug\net8.0\Aula 1  fase 2.deps.json
+C:\Users\jefferson.crodrigue4\source\repos\Aula 1  fase 2\Aula 1  fase 2\bin\Debug\net8.0\Aula 1  fase 2.runtimeconfig.json
+C:\Users\jefferson.crodrigue4\source\repos\Aula 1  fase 2\Aula 1  fase 2\bin\Debug\net8.0\Aula 1  fase 2.dll
+C:\Users\jefferson.crodrigue4\source\repos\Aula 1  fase 2\Aula 1  fase 2\bin\Debug\net8.0\Aula 1  fase 2.pdb
+C:\Users\jefferson.crodrigue4\source\repos\Aula 1  fase 2\Aula 1  fase 2\obj\Debug\net8.0\Aula 1  fase 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jefferson.crodrigue4\source\repos\Aula 1  fase 2\Aula 1  fase 2\obj\Debug\net8.0\Aula 1  fase 2.AssemblyInfoInputs.cache
+C:\Users\jefferson.crodrigue4\source\repos\Aula 1  fase 2\Aula 1  fase 2\obj\Debug\net8.0\Aula 1  fase 2.AssemblyInfo.cs
+C:\Users\jefferson.crodrigue4\source\repos\Aula 1  fase 2\Aula 1  fase 2\obj\Debug\net8.0\Aula 1  fase 2.csproj.CoreCompileInputs.cache
+C:\Users\jefferson.crodrigue4\source\repos\Aula 1  fase 2\Aula 1  fase 2\obj\Debug\net8.0\Aula 1  fase 2.dll
+C:\Users\jefferson.crodrigue4\source\repos\Aula 1  fase 2\Aula 1  fase 2\obj\Debug\net8.0\refint\Aula 1  fase 2.dll
+C:\Users\jefferson.crodrigue4\source\repos\Aula 1  fase 2\Aula 1  fase 2\obj\Debug\net8.0\Aula 1  fase 2.pdb
+C:\Users\jefferson.crodrigue4\source\repos\Aula 1  fase 2\Aula 1  fase 2\obj\Debug\net8.0\Aula 1  fase 2.genruntimeconfig.cache
+C:\Users\jefferson.crodrigue4\source\repos\Aula 1  fase 2\Aula 1  fase 2\obj\Debug\net8.0\ref\Aula 1  fase 2.dll
